@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Language stats: the app is Python; the template and stylesheet are its UI
+static/** linguist-detectable=false
+templates/** linguist-detectable=false
