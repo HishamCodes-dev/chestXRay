@@ -2,6 +2,8 @@
 
 A Flask web app that reads a chest X-ray image and classifies it as normal or pneumonia with a Keras model.
 
+There is no hosted demo. The app needs TensorFlow and the 21 MB model file, so it runs locally: see Run locally below.
+
 ## What it does
 
 - Upload a chest X-ray as PNG, JPG, JPEG or WEBP, up to 10 MB
